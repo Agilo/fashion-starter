@@ -5,13 +5,12 @@ __metadata:
   version: 8
   cacheKey: 10c0
 
-"@agilo/medusa-analytics-plugin@npm:^1.4.0":
-  version: 1.4.0
-  resolution: "@agilo/medusa-analytics-plugin@npm:1.4.0"
+"@agilo/medusa-analytics-plugin@npm:^1.5.0":
+  version: 1.5.0
+  resolution: "@agilo/medusa-analytics-plugin@npm:1.5.0"
   dependencies:
     "@radix-ui/react-popover": "npm:^1.1.14"
     "@radix-ui/react-slot": "npm:^1.2.3"
-    "@tanstack/react-query": "npm:5.64.2"
     class-variance-authority: "npm:^0.7.1"
     clsx: "npm:^2.1.1"
     date-fns: "npm:^4.1.0"
@@ -29,7 +28,8 @@ __metadata:
     "@medusajs/icons": ">=2.11.0 <3.0.0"
     "@medusajs/medusa": ">=2.11.0 <3.0.0"
     "@medusajs/ui": ">=4.0.0 <5.0.0"
-  checksum: 10c0/15f3556bfda4c5c5d99f9671e8ba6d39b17b20df3e1f940d9dedaf0970dfa10d3e476ce963ce18b0f3a66f58230da731a2bd2081634dcbbc696552c62bf5de2d
+    "@tanstack/react-query": ^5.64.2
+  checksum: 10c0/ef6a9b83c9a369027937b668b7004a5ecfa6d4e4fe1c91068aac8dc5283fcccd35c9c62e01e3775ea2af969fc63273d2ac1fe33525f8ae28365cfaf23259909b
   languageName: node
   linkType: hard
 
@@ -12242,7 +12242,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "fashion-starter-medusa@workspace:."
   dependencies:
-    "@agilo/medusa-analytics-plugin": "npm:^1.4.0"
+    "@agilo/medusa-analytics-plugin": "npm:^1.5.0"
     "@medusajs/admin-sdk": "npm:2.21.2"
     "@medusajs/cli": "npm:2.21.2"
     "@medusajs/framework": "npm:2.21.2"
