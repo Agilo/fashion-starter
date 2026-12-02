@@ -23,38 +23,39 @@
     "test:unit": "TEST_TYPE=unit NODE_OPTIONS=--experimental-vm-modules jest --silent --runInBand --forceExit"
   },
   "dependencies": {
-    "@agilo/medusa-analytics-plugin": "^1.5.0",
-    "@medusajs/admin-sdk": "2.21.2",
-    "@medusajs/cli": "2.21.2",
-    "@medusajs/framework": "2.21.2",
-    "@medusajs/icons": "2.21.2",
-    "@medusajs/medusa": "2.21.2",
-    "@medusajs/types": "2.21.2",
-    "@medusajs/ui": "4.2.6",
+    "@agilo/medusa-analytics-plugin": "^1.5.1",
+    "@medusajs/admin-sdk": "2.23.1",
+    "@medusajs/cli": "2.23.1",
+    "@medusajs/framework": "2.23.1",
+    "@medusajs/icons": "2.23.1",
+    "@medusajs/medusa": "2.23.1",
+    "@medusajs/types": "2.23.1",
+    "@medusajs/ui": "4.3.1",
     "@react-email/components": "^1.0.7",
-    "@tanstack/react-query": "5.64.2",
-    "posthog-node": "^5.24.15",
+    "@tanstack/react-query": "5.107.1",
+    "posthog-node": "^5.57.0",
     "react-dropzone": "^15.0.0",
+    "react-is": "^19.3.1",
     "resend": "^6.9.2"
   },
   "devDependencies": {
-    "@medusajs/test-utils": "2.21.2",
+    "@medusajs/test-utils": "2.23.1",
     "@react-email/preview-server": "^5.2.8",
     "@swc/core": "^1.15.11",
     "@swc/jest": "^0.2.39",
     "@types/jest": "^29.5.14",
-    "@types/node": "^22.19.11",
-    "@types/react": "^18.3.28",
-    "@types/react-dom": "^18.3.7",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
     "jest": "^29.7.0",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "react-email": "5.2.8",
     "ts-node": "^10.9.2",
     "typescript": "^5.9.3"
   },
   "engines": {
-    "node": "^20.19.0 || >=22.12.0"
+    "node": ">=24.0.0 <25"
   },
   "packageManager": "yarn@4.7.0"
 }
